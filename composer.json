@@ -1,0 +1,7 @@
+{
+  "require": {
+    "php": ">=8.2",
+    "mike42/escpos-php": "^4.0",
+    "workerman/workerman": "^4.1 || ^5.0"
+  }
+}

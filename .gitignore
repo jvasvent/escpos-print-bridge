@@ -1,0 +1,38 @@
+# Binarios de PHP descargados desde GitHub Releases
+php/
+
+# Dependencias de Composer (si las instalas localmente)
+vendor/
+composer.lock
+
+# Certificados SSL / TLS locales y llaves privadas
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.srl
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.temp
+*.bak
+*.zip
+*.7z
+
+# Bats
+*.bat
+*.vbs
+*.txt
+*.phar
+*.back
+
+# Archivos de sistema y entorno en Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
